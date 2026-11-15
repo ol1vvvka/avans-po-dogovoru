@@ -1,0 +1,2 @@
+payment_id,contract_id,work_id,purpose,amount,status,created_at,paid_at,refunded_at
+P-1,D-2,W-11,Чужой,1000.00,paid,2026-09-21,2026-09-22,

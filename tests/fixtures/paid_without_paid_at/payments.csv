@@ -1,0 +1,2 @@
+payment_id,contract_id,work_id,purpose,amount,status,created_at,paid_at,refunded_at
+P-1,D-1,,Аванс,30000.00,paid,2026-08-30,,

@@ -1,0 +1,4 @@
+work_id,contract_id,title,price,status,completed_at,cancelled_at
+W-11,D-1,Съёмка,50000.00,done,2026-09-20,
+W-11,D-1,Дубль,10000.00,planned,,
+W-21,D-2,Логотип,20000.00,planned,,
